@@ -110,7 +110,8 @@ if (bookingForm) {
 
     // Ghana number: convert local 054... format to international 23354... for wa.me.
     const whatsappNumber = "233" + "0540413454".replace(/^0+/, "");
-    window.location.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    const waUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+    if (!window.open(waUrl, "_blank", "noopener")) window.location.href = waUrl;
     formStatus.textContent = "WhatsApp is opening with your booking request ready to send.";
   });
 }

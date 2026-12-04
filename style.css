@@ -25,3 +25,11 @@
 .service-card.reveal-on-scroll:nth-child(3),.gallery-item.reveal-on-scroll:nth-child(3){transition-delay:.14s}
 .service-card.reveal-on-scroll:nth-child(4),.gallery-item.reveal-on-scroll:nth-child(4){transition-delay:.2s}
 @media(prefers-reduced-motion:reduce){.reveal-on-scroll{opacity:1;transform:none;transition:none}.service-card:hover{transform:none}}
+
+/* Fixes: cropped logo, natural-ratio gallery */
+.brand img{width:auto;height:50px}
+.footer-brand img{width:auto;height:76px;padding:6px}
+.gallery{display:block;columns:3;column-gap:14px}
+.gallery-item{break-inside:avoid;margin:0 0 14px}
+.gallery-item img{height:auto;aspect-ratio:2/3}
+@media(max-width:700px){.brand img{height:44px}.gallery{columns:2;column-gap:9px}.gallery-item{margin-bottom:9px}}
